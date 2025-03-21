@@ -42,15 +42,11 @@ Overall, the application will enhance productivity within the Residence Life Tea
 
 **Current Status**
 
-A survey and two meetings with the client are planned for next week.
-
-The full feature list will be finalized by the end of next week.
-
-The architecture is still under discussion between the team and the client.
+The architecture is still under discussion between the team and the IT department.
 
 During the summer, testing will be conducted with actual residents to gather feedback and assess usability before the initial release.
 
-Database and IT Compliance
+**Database and IT Compliance**
 
 The University IT Department's database resources must be used for compliance reasons.
 
@@ -58,7 +54,7 @@ However, access to university IT resources won't be available until at least Sep
 
 Temporary Solution: Firebase will be used for development until university resources become available.
 
-Risk Management
+**Risk Management**
 
 Primary Risk: Data Confidentiality
 
@@ -80,7 +76,7 @@ Fully refined based on feedback from the initial release.
 
 Compliance with university IT infrastructure finalized.
 
-Next Steps
+**Next Steps**
 
 Conduct a survey and meetings with the client next week to finalize feature requirements.
 
