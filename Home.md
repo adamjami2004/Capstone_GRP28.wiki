@@ -1,8 +1,8 @@
 **# Group 28 Capstone Project Wiki**
 
-Project Overview
+# Project Overview
 
-**Team Members**
+## **Team Members**
 
 Adam Jami
 
@@ -12,37 +12,86 @@ Tachfine Bihya
 
 Since all team members have similar skill sets, roles will overlap, and all members will contribute to all aspects of development.
 
-**Project Description**
+## **Project Description**
 
 The capstone project is a residence management application designed for the University of Ottawa Residence Services. The app aims to streamline communication and task management for residence staff, including coordinators, team leads, and community advisors (CAs), while also enhancing the living experience for residents.
 
-**Key Features & Benefits**
+## **Key Features & Benefits**
 
-For Residence Staff:
+### # Requirements for Staff Users
+Centralization of Resources
 
-Improved workflow automation.
+A unified platform to store and manage important documents, guidelines, and tools for staff members.
 
-Easier coordination between team members.
+Task Management System
 
-Enhanced communication with residents.
+Tasks assigned to staff members.
 
-**For Residents:**
+Monitored and updated by coordinators.
 
-Platform to communicate with residence staff.
+Status tracking for ongoing and completed tasks.
 
-Chore organization system for roommates.
+Event Advertisement
 
-Complaint submission to Community Advisors.
+A feed displaying upcoming events and announcements.
 
-Event scheduling (e.g., organizing a soccer game on a Wednesday afternoon).
+Ability to pin important events or updates.
 
-Overall, the application will enhance productivity within the Residence Life Team and foster a more organized community environment.
+Notifications for urgent announcements.
 
-**Project Architecture**
+Activity Registration
+
+System for tracking student sign-ups for events and programs.
+
+Real-time attendance tracking for staff members.
+
+Quick Access to Resources
+
+Immediate access to safety and protection resources.
+
+Contact directory for emergency services and support.
+
+### Requirements for Student Users
+
+Organization of Drop-in Sessions
+
+Scheduling system for drop-in sessions with staff.
+
+Notifications and reminders for booked sessions.
+
+Event Sharing and Access
+
+View all campus events in one centralized location.
+
+RSVP and receive event reminders.
+
+Access to Resources
+
+Easy access to academic, social, and mental health support resources.
+
+Categorized and searchable resource database.
+
+Roommate Coordination System
+
+A platform for students to manage shared responsibilities with roommates.
+
+Messaging and scheduling tools for roommate communication.
+
+Chores System
+
+Ability to assign and track household chores.
+
+Notifications for upcoming or overdue tasks.
+
+Centralized Resources
+
+A unified space for important student-related documents, guides, and tools.
+
+## **Project Architecture**
 
 **Current Status**
 
-The architecture is still under discussion between the team and the IT department.
+The architecture is still under discussion between the team and the IT department. With are using React Native and Firebase to move quickly while it is still pending
 
 During the summer, testing will be conducted with actual residents to gather feedback and assess usability before the initial release.
 
@@ -78,7 +127,6 @@ Compliance with university IT infrastructure finalized.
 
 **Next Steps**
 
-Conduct a survey and meetings with the client next week to finalize feature requirements.
 
 Continue development using Firebase until university IT resources are accessible.
 
@@ -87,4 +135,6 @@ Implement security measures to ensure data confidentiality.
 Conduct testing with actual residents during the summer to collect feedback.
 
 Prepare the first version of the app for release in August 2025.
+
+Beta test in June
 
