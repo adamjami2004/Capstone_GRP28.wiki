@@ -13,5 +13,15 @@ We did not meet any serious issue during this first semester. The only roadblock
 
 # Estimated time spent by each team member. 
 
-Adam Jami : ççççç             
+Adam Jami : 
+Tachfine Bihya : 
+Abdel Amine :  
 
+# Have you achieved what you planned for the first semester?          
+Yes, the plan we had was succesfully completed and we hope the project is going to continue the way it is now.
+
+# What is your plan for the second semester
+Update the DB setting after the IT department's input
+Deploy in August a first version on the app store
+Get a few feedback loops and updatethe app regularly for users
+Test the app in June (Beta Test with real users) 
