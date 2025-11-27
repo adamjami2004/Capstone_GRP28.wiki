@@ -1,5 +1,83 @@
 **# Group 28 Capstone Project Wiki**
 
+
+# Fall 2024 Update (Semester 2)
+
+## Overview of This Semester
+This semester marked the beginning of the fully rebuilt version of the app. Over the summer, the team restarted the entire project from scratch using a cleaner architecture, improved file structure, and a more stable Expo + Firebase setup. When the Fall semester began in September, the foundation of the app was already working, so the focus shifted toward building real features, refining the UI, and preparing the application for internal testing with Residence Life staff.
+
+Throughout the term, we continued to hold meetings every two weeks and also met with members of the Residence Life team for feedback. Our original client went on medical leave early in the semester, so we presented our progress to other members of the Residence Life staff instead.
+
+---
+
+## Major Features Implemented This Semester
+
+### Feed (Posts + Likes)
+A working feed where staff can publish posts, updates, announcements, and reminders. Students can view all posts and “like” them. Data syncs through Firestore so updates appear instantly.
+
+### Calendar (Monthly View)
+A calendar that displays all residence events for the month. Events contain a title, description, time, and optional location. This is one of the primary navigation tools for students.
+
+### Resources Page (FAQ + PDFs)
+The Resources section includes a searchable list of questions and answers. Each resource entry may include:
+- A text explanation  
+- A downloadable PDF stored in Firebase Storage
+
+This feature was specifically requested by the Residence Life team.
+
+### Profile Page (Basic Info)
+The profile page now contains:
+- Full name 
+- Position 
+- Residence  
+- Email
+- Image
+
+Users can edit their information as needed. Avatars were removed for simplicity.
+
+### Room Reservation System
+Supports buildings that offer reservable rooms (study rooms, multipurpose rooms, music rooms, etc.). Users can check availability, reserve a room, and view upcoming reservations.
+
+### Availability Checker
+A module that shows the live status of shared equipment and spaces such as printers or laundry rooms. Status can be:
+
+### Duty Shifts
+CAs can view and manage their duty shifts directly in the app. They can quickly see upcoming assigned shifts and keep track of their responsibilities.
+
+### Time-Off Requests 
+CAs can submit time-off requests. Each request includes:
+- Dates requested  
+- Optional notes  
+- Status (pending, approved, denied)
+
+---
+
+## Architecture Updates
+The new architecture is built on:
+- **Expo + React Native**
+- **Expo Router** for file-based navigation
+- **Firebase Authentication**
+- **Firebase Storage** for PDFs
+- **Real-time listeners** for availability data
+
+The new structure is much cleaner and easier to maintain than last year’s prototype.
+
+---
+
+## Progress Summary
+From September to the end of November, the team:
+- Implemented all major core features  
+- Improved UI consistency across the app  
+- Resolved Firebase integration issues  
+- Completed bi-weekly internal testing  
+
+
+The app is now stable, functional.
+
+---
+
+
+
 # Project Overview
 
 ## **Team Members**
