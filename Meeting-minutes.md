@@ -1,3 +1,131 @@
+# Meeting Minutes – Fall 2024 (Semester 2)
+
+## Meeting Minutes – Friday, September 6, 2024
+**Meeting Manager:** Tachfine  
+**Platform:** Microsoft Teams  
+**Attendees:** All
+
+### Discussion Summary
+- Reviewed full summer rebuild.  
+- Set priorities for Fall semester.  
+- Discussed timeline and what should be demonstrated first.
+
+### Decisions Made
+- Feed is the first feature to finalize.  
+- Calendar development starts immediately afterward.
+
+### Action Items
+- Adam: Finish feed UI.  
+- Tachfine: Start calendar structure.  
+- Abdelaziz: Create Firestore collections for posts/events.
+
+---
+
+## Meeting Minutes – Friday, September 20, 2024
+**Meeting Manager:** Adam  
+**Platform:** Teams
+
+### Discussion Summary
+- Feed functional; liking needs small corrections.  
+- Calendar rendering mostly done.  
+- Resources page design locked in.
+
+### Client Feedback
+Showed the progress to Residence Life staff. They asked for PDF support in Resources.
+
+### Decisions Made
+- Add PDF upload/download.
+
+### Action Items
+- Abdelaziz: Integrate Firebase Storage.  
+- Tachfine: Build resource details page.  
+- Adam: Fix liking logic.
+
+---
+
+## Meeting Minutes – Friday, October 4, 2024
+**Meeting Manager:** Abdelaziz  
+**Platform:** WhatsApp Call
+
+### Discussion Summary
+- Resource upload working correctly.  
+- Profile backend complete.  
+- Room reservation UI started.
+
+### Decisions Made
+- Priority goes to completing reservations before availability checker.
+
+### Action Items
+- Adam: Reservation system screens.  
+- Tachfine: Availability logic.  
+- Abdelaziz: Profile edit backend.
+
+---
+
+## Meeting Minutes – Friday, October 18, 2024
+**Meeting Manager:** Tachfine  
+**Platform:** Teams
+
+### Discussion Summary
+- Duty shifts implemented with sample data.  
+- Time-off requests almost complete.  
+- Availability checker showing initial statuses.
+
+### Client Feedback
+Residence Life suggested clearer labeling for CA-only features.
+
+### Decisions Made
+- Improve UI labels and color coding.
+
+### Action Items
+- Adam: UI polish and labels.  
+- Abdelaziz: Time-off data validation.  
+- Tachfine: Improve availability UI.
+
+---
+
+## Meeting Minutes – Friday, November 1, 2024
+**Meeting Manager:** Adam  
+**Platform:** Teams
+
+### Discussion Summary
+- Reservation and availability modules finished.  
+- Feed and calendar stable.  
+- Found several bugs during testing.
+
+### Decisions Made
+- Conduct a full QA cycle.
+
+### Action Items
+- All: Test, log bugs, fix issues.
+
+---
+
+## Meeting Minutes – Saturday, November 16, 2024
+**Meeting Manager:** Abdelaziz  
+**Platform:** Teams
+
+### Discussion Summary
+- Completed QA and fixed ~15 bugs.  
+- Resources PDFs load faster after caching fix.  
+- Time-off request UI polished.
+
+### Client Feedback
+Presented updated version to Residence Life team. Small text and formatting suggestions received.
+
+### Decisions Made
+- Final polish before wrapping up for the semester.
+
+### Action Items
+- Adam & Tachfine: UI cleanup.  
+- Abdelaziz: Firestore cleanup.
+
+---
+
+# (Original Semester 1 Meeting Minutes)
+
+
+
 **Meeting Minutes – Thursday, January 23, 2025**
 
 Attendees: Tachfine Bihya, Adam Jami, Abdelaziz
