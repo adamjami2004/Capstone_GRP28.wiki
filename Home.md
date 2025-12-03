@@ -1,7 +1,7 @@
-**# Group 28 Capstone Project Wiki**
+**# TEAM 16 Capstone Project Wiki**
 
 
-# Fall 2024 Update (Semester 2)
+# Fall 2025 Update (Semester 2)
 
 ## Overview of This Semester
 This semester marked the beginning of the fully rebuilt version of the app. Over the summer, the team restarted the entire project from scratch using a cleaner architecture, improved file structure, and a more stable Expo + Firebase setup. When the Fall semester began in September, the foundation of the app was already working, so the focus shifted toward building real features, refining the UI, and preparing the application for internal testing with Residence Life staff.
